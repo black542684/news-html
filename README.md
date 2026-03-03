@@ -14,7 +14,7 @@
 
 ### 环境要求
 
-- Node.js 18+  
+- Node.js 18+
 - Yarn
 - Git
 
@@ -22,7 +22,7 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/yourusername/news-html.git
+git clone https://github.com/black542684/news-html.git
 cd news-html
 
 # 安装依赖
@@ -171,16 +171,6 @@ yarn build
 3. 提交你的更改 (`git commit -m 'Add some amazing feature'`)
 4. 推送到分支 (`git push origin feature/amazing-feature`)
 5. 打开一个 Pull Request
-
-## 📄 许可证
-
-本项目采用 MIT 许可证 - 查看 [LICENSE](LICENSE) 文件了解详情
-
-## 📞 联系方式
-
-- 项目链接：[https://github.com/yourusername/news-html](https://github.com/yourusername/news-html)
-- 作者：Your Name
-- 邮箱：your.email@example.com
 
 ---
 
